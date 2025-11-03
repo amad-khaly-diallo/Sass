@@ -83,19 +83,8 @@
             }
 
             &.btn-outline {
-              display: block;
-              margin: 1rem 2rem;
-              padding: 0.8rem 1.2rem;
-              text-align: center;
-              color: $color-light;
-              border: 2px solid $color-accent;
-              border-radius: 8px;
-
-              &:hover {
-                background: $color-accent;
-                color: white;
-                padding-left: 1.2rem;
-              }
+              @include button-styles;
+              margin: 1rem;
             }
           }
         }

@@ -5,3 +5,19 @@ $color-gray: #c4c4c4;
 $color-accent: #000;
 $container-width: 1440px;
 $color-bluewhite: #0A0137;
+
+@mixin button-styles {
+    display: block;
+    margin: 1rem 2rem;
+    padding: 0.8rem 1.2rem;
+    text-align: center;
+    color: $color-light;
+    border: 2px solid $color-accent;
+    border-radius: 8px;
+
+    &:hover {
+        background: $color-accent;
+        color: white;
+        padding-left: 1.2rem;
+    }
+}
