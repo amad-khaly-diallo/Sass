@@ -1,0 +1,49 @@
+@use '../base/variables' as *;
+.hero {
+  padding: 4rem 1rem;
+  background: $color-light;
+
+  .hero-content {
+    width: 100%;
+    max-width: $container-width;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+
+    .hero-text {
+      flex: 1;
+
+      h2 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+
+      p {
+        margin-bottom: 1.5rem;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+      }
+    }
+
+    .hero-image {
+      flex: 1;
+      img {
+        border-radius: 10px;
+        width: 100%;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .hero-content {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+}

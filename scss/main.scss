@@ -1,0 +1,28 @@
+@use 'base/reset';
+@use 'base/variables';
+@use 'base/typography';
+@use 'components/header';
+@use 'components/hero';
+@use 'components/featured-games';
+@use 'components/team';
+@use 'components/conclusion';
+@use 'components/footer';
+
+.btn {
+  display: inline-block;
+  background: variables.$color-accent;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  transition: 0.3s;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: variables.$container-width;
+  margin: auto;
+} 

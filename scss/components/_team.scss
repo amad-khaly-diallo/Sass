@@ -1,0 +1,58 @@
+@use '../base/variables' as *;
+.team {
+  background: $color-light;
+  text-align: center;
+  padding: 4rem 1rem;
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+
+    .team-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
+      .image-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 1rem;
+
+        img {
+          border-radius: 50%;
+          width: 80px;
+          margin-bottom: 0.5rem;
+        }
+      }
+
+
+      h4 {
+        margin-bottom: 0.25rem;
+      }
+
+      p {
+        font-size: 0.9rem;
+        color: $color-gray;
+      }
+      .skills {
+        margin-top: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        span {
+          display: inline-block;
+          background: $color-gray;
+          color: $color-accent;
+          padding: 0.4rem 1rem;
+          border-radius: 50vh;
+          font-size: 0.8rem;
+          margin: 0.2rem;
+        }
+      }
+    }
+  }
+}

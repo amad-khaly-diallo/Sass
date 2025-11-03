@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Game Factory</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="scss/main.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo-container">
+        <img src="img/logo.png" alt="Game Factory Studios Logo" />
+        <h1 class="logo">The Game Factory</h1>
+      </div>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#">Games</a></li>
+          <li><a href="#">Team</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+        <a href="#" class="btn btn-outline">Contact</a>
+      </nav>
+
+      <div class="menu-mobile" aria-expanded="false" role="button" tabindex="0">
+        <i class="fa-solid fa-bars"></i>
+        <i class="fa-solid fa-xmark"></i>
+        <div class="menu-dropdown">
+          <ul>
+            <li><a href="#">Games</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#" class="btn btn-outline">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h2>Crafting Epic <br>Gaming Experiences</h2>
+        <p>We're an indie game studio passionate about creating immersive worlds, compelling narratives, and unforgettable gameplay moments that bring players together.</p>
+        <div class="buttons">
+          <a href="#" class="btn">Play our games</a>
+          <a href="#" class="btn btn-outline">Learn more</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="img/hero.png" alt="Game controller" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Games -->
+  <section class="featured">
+    <div class="container">
+      <h3>Featured Games</h3>
+      <p>Discover our latest gaming adventures, each crafted with passion and attention to detail</p>
+
+      <div class="game-grid">
+        <div class="game-card">
+          <img src="img/card-1.png" alt="">
+          <h4>Mystic Realms</h4>
+          <p>An epic fantasy RPG mixing magic, mysteries & ancient adventures.</p>
+          <a href="#" class="btn">Play now</a>
+        </div>
+        <div class="game-card">
+          <img src="img/card-2.png" alt="">
+          <h4>Cyber Hunters</h4>
+          <p>Race beyond dystopian streets in an immersive cyberpunk world.</p>
+          <a href="#" class="btn">Learn more</a>
+        </div>
+        <div class="game-card">
+          <img src="img/card-3.png" alt="">
+          <h4>Ocean Depths</h4>
+          <p>Explore the mysteries of the deep sea in this adventure-driven story.</p>
+          <a href="#" class="btn">Play now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Meet Our Team -->
+  <section class="team">
+    <div class="container">
+      <h3>Meet Our Team</h3>
+      <p>The creative minds behind our games, each bringing unique talents and passion to every project</p>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="image-card">
+            <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="">
+          </div>
+          <h4>Alex Rivera</h4>
+          <span>Game Director</span>
+          <p>
+            Visionary leader with 10+ years in AAA game development, passionate about storytelling and player experience.
+          </p>
+          <div class="skills">
+            <span>Unity</span>
+            <span>C#</span>
+            <span>Game Design</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="image-card">
+            <img src="https://randomuser.me/api/portraits/women/2.jpg" alt="">
+          </div>
+          <h4>Maya Chen</h4>
+          <span>Lead Artist</span>
+          <p>Creative genius specializing in concept art and 3D modeling, bringing fantastical worlds to life with stunning visuals.</p>
+          <div class="skills">
+            <span>Photoshop</span>
+            <span>Blender</span>
+            <span>ZBrush</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="image-card">
+            <img src="https://randomuser.me/api/portraits/men/3.jpg" alt="">
+          </div>
+          <h4>Jordan Blake</h4>
+          <span>Senior Developer</span>
+          <p>
+            Full-stack developer and Unity expert, crafting seamless gameplay mechanics and robust game systems.
+          </p>
+          <div class="skills">
+            <span>Unity</span>
+            <span>C#</span>
+            <span>C++</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="image-card">
+            <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="">
+          </div>
+          <h4>Sam Rodriguez</h4>
+          <span>Audio Designer</span>
+          <p>
+            Sound wizard creating immersive audio experiences, from epic orchestral scores to subtle environmental sounds
+          </p>
+          <div class="skills">
+            <span>FMOD</span>
+            <span>Wwise</span>
+            <span>Pro Tools</span>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="image-card">
+            <img src="https://randomuser.me/api/portraits/women/5.jpg" alt="">
+          </div>
+          <h4>Mike Moreau</h4>
+          <span>Lead Game Designer</span>
+          <p>
+            Visionary designer blending narrative depth with intuitive gameplay. Specializes in level design, player experience, and mechanics that spark emotion and immersion.
+          </p>
+          <div class="skills">
+            <span>Game Design</span>
+            <span>Level Design</span>
+            <span>UX/UI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="conclusion-section">
+    <div class="container">
+      <div class="img">
+        <img src="img/logo.png" alt="Game development illustration" />
+      </div>
+      <p>
+        At Game Factory Studios, we craft worlds that players don’t just explore—they live in. Founded by a team of passionate developers, artists, and storytellers, our mission is to create immersive gaming experiences that blend cutting-edge technology with unforgettable narratives.
+        From concept to launch, we push creative boundaries to deliver games that challenge, inspire, and entertain. Whether it’s a heart-pounding action adventure or a quiet moment in a hand-painted landscape, every detail is designed to spark wonder.
+        We believe games are more than entertainment—they’re a form of expression, connection, and discovery. Join us on our journey to build the next generation of interactive storytelling.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Game Factory Studios</h4>
+        <p>Creating immersive gaming experiences that bring players together from around the world.</p>
+      </div>
+      <div>
+        <h4>Games</h4>
+        <ul>
+          <li><a href="#">Mystic Realms</a></li>
+          <li><a href="#">Cyber Hunter</a></li>
+          <li><a href="#">Ocean Depths</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class=" container footer-form">
+      <h4>Stay Updated</h4>
+      <p>Get the latest news about our games and studio updates</p>
+      <form action="#">
+        <input type="email" placeholder="Enter your email" />
+        <button type="submit" class="btn">Subscribe</button>
+      </form>
+
+    </div>
+    <div class="container copyright-div">
+      <p class="copyright">© 2025 Game Factory Studios. All rights reserved.</p>
+      <p class="made-with">Made with ❤️ ️by passionate gamers</p>
+      <p class="privacy-policy"><a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    const menuMobile = document.querySelector('.menu-mobile');
+
+    menuMobile.addEventListener('click', () => {
+      const expanded = menuMobile.getAttribute('aria-expanded') === 'true';
+      menuMobile.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    });
+  </script>
+
+
+</body>
+
+</html>
