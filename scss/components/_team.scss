@@ -4,17 +4,22 @@
   text-align: center;
   padding: 4rem 1rem;
 
+  p {
+    color: $color-dark;
+  }
+
   .team-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 2rem;
     margin-top: 2rem;
 
     .team-card {
       background: white;
+      text-align: start;
       padding: 1rem;
       border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
 
       .image-card {
         display: flex;
@@ -24,19 +29,29 @@
 
         img {
           border-radius: 50%;
-          width: 80px;
+          width: 150px;
+          height: 150px;
+          object-fit: cover;
           margin-bottom: 0.5rem;
         }
       }
 
 
       h4 {
-        margin-bottom: 0.25rem;
+        margin: 2rem 0 .3rem 0;
+        color: $color-dark;
+        font-size: 1.2rem;
+      }
+
+      span {
+        font-size: 1.1rem;
+        color: $color-accent;
+        margin-bottom: 0.6rem;
       }
 
       p {
-        font-size: 0.9rem;
-        color: $color-gray;
+        font-size: .9rem;
+        color: $color-dark;
       }
       .skills {
         margin-top: 1rem;

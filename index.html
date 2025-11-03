@@ -13,13 +13,12 @@
 <body>
 
   <!-- Header -->
-  <header class="header">
+  <header class="header" data-menu-open="false">
     <div class="container">
       <div class="logo-container">
         <img src="img/logo.png" alt="Game Factory Studios Logo" />
         <h1 class="logo">The Game Factory</h1>
       </div>
-
       <nav class="nav">
         <ul>
           <li><a href="#">Games</a></li>
@@ -28,8 +27,7 @@
         </ul>
         <a href="#" class="btn btn-outline">Contact</a>
       </nav>
-
-      <div class="menu-mobile" aria-expanded="false" role="button" tabindex="0">
+      <div class="menu-mobile" aria-expanded="false">
         <i class="fa-solid fa-bars"></i>
         <i class="fa-solid fa-xmark"></i>
         <div class="menu-dropdown">
@@ -41,9 +39,9 @@
           </ul>
         </div>
       </div>
+      <div class="menu-overlay"></div>
     </div>
   </header>
-
 
 
   <!-- Hero -->
@@ -177,19 +175,6 @@
     </div>
   </section>
 
-  <section class="conclusion-section">
-    <div class="container">
-      <div class="img">
-        <img src="img/logo.png" alt="Game development illustration" />
-      </div>
-      <p>
-        At Game Factory Studios, we craft worlds that players don’t just explore—they live in. Founded by a team of passionate developers, artists, and storytellers, our mission is to create immersive gaming experiences that blend cutting-edge technology with unforgettable narratives.
-        From concept to launch, we push creative boundaries to deliver games that challenge, inspire, and entertain. Whether it’s a heart-pounding action adventure or a quiet moment in a hand-painted landscape, every detail is designed to spark wonder.
-        We believe games are more than entertainment—they’re a form of expression, connection, and discovery. Join us on our journey to build the next generation of interactive storytelling.
-      </p>
-    </div>
-  </section>
-
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-grid">
@@ -239,14 +224,7 @@
     </div>
   </footer>
 
-  <script>
-    const menuMobile = document.querySelector('.menu-mobile');
-
-    menuMobile.addEventListener('click', () => {
-      const expanded = menuMobile.getAttribute('aria-expanded') === 'true';
-      menuMobile.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-    });
-  </script>
+  <script src="js/main.js"></script>
 
 
 </body>
